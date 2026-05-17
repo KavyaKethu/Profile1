@@ -1,0 +1,104 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f5e7e3;
+}
+
+.card {
+    width: 90%;
+    max-width: 800px;
+    background-color: #d9b2a8;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    text-align: left;
+}
+
+.header {
+    background-color: #4a2c2a;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    position: relative;
+}
+
+.header .logo {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+
+.header .logo span {
+    color: #f8c44c;
+}
+
+.header .congrats {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+.content {
+    display: flex;
+    padding: 1.5rem;
+}
+
+.left {
+    flex: 2;
+}
+
+.name {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.info {
+    margin: 0.5rem 0;
+    font-size: 1rem;
+}
+
+.package {
+    margin: 1rem 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #4a2c2a;
+}
+
+.testimonial {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right img {
+    width: 100%;
+    max-width: 150px;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.footer {
+    background-color: #4a2c2a;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
